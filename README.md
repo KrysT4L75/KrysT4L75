@@ -1,8 +1,6 @@
 # Hi, I’m KrysT4L75
 
-I’m building [Everwell](https://github.com/KrysT4L75/EverwellAgent), a personal AI assistant that runs locally and keeps everyday chats separate from health conversations. I also work on [machine learning for mental health research](https://github.com/KrysT4L75/NSSI-Model) and [Commute](https://github.com/KrysT4L75/Shenzhen-HK-simChange), an offline Android app for students traveling between Shenzhen and Hong Kong.
-
-**Python · TypeScript · Java** · [Browse my projects](https://github.com/KrysT4L75?tab=repositories&type=source)
+I’m building [Everwell](https://github.com/KrysT4L75/EverwellAgent), a personal AI assistant that runs locally and keeps everyday chats separate from health conversations. 
 
 ## Open Source Contributions
 
