@@ -8,6 +8,8 @@ I’m building [Everwell](https://github.com/KrysT4L75/EverwellAgent), a persona
 
 I look for small, actively maintained projects where I can help with long-standing issues.
 
+<!-- external-prs:start -->
+
 | Pull request | Proposed change |
 | :--- | :--- |
 | [syFinance #75](https://github.com/AkaruiYami/syFinance/pull/75) | Let users set wishlist priorities and keep them through exports and restores. |
@@ -15,5 +17,7 @@ I look for small, actively maintained projects where I can help with long-standi
 | [clearbank-api-client-go #66](https://github.com/brokeyourbike/clearbank-api-client-go/pull/66) | Check an API token with `GET /v1/Test` without signing a request body. |
 | [satellit #12](https://github.com/andersmarkendahl/satellit/pull/12) | Detect collisions with moons so rockets can’t fly through them. |
 | [rait #70](https://github.com/nyetwurk/rait/pull/70) | Limit “Replace All in Tabs” to bookmark folders and leave tabs open for empty folders. |
+
+<!-- external-prs:end -->
 
 [View all external pull requests and their status →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKrysT4L75+-user%3AKrysT4L75&type=pullrequests)
