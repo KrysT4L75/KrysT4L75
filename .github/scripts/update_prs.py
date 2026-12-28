@@ -8,7 +8,9 @@ from pathlib import Path
 LOGIN = "KrysT4L75"
 START = "<!-- external-prs:start -->"
 END = "<!-- external-prs:end -->"
-VISIBLE = 8
+MERGED_LIMIT = 5
+OPEN_LIMIT = 3
+LABELS = {"MERGED": "🟣 Merged", "OPEN": "🟢 Open", "DRAFT": "⚪ Draft", "CLOSED": "🔴 Closed"}
 QUERY = """
 query($login: String!, $endCursor: String) {
   user(login: $login) {
@@ -27,8 +29,22 @@ query($login: String!, $endCursor: String) {
 
 # Optional handwritten descriptions. New PRs use their public titles.
 DESCRIPTIONS = {
+    "https://github.com/mchittineni/bengaluru-traffic/pull/60":
+        "Calculate peak delay across individual traffic queues",
+    "https://github.com/quangshuynh/steam-value-lookup/pull/12":
+        "Handle malformed Steam profiles without a server error",
+    "https://github.com/groupsum/portwyrm/pull/64":
+        "Test JSON input from files and the command line",
+    "https://github.com/i2mint/stream2py/pull/51":
+        "Let readers finish when a stream ends",
     "https://github.com/AkaruiYami/syFinance/pull/75":
-        "Let users set wishlist priorities and keep them through exports and restores.",
+        "Add editable priorities to wishlist items",
+    "https://github.com/arobirosa/learn-bulgarian-flashcard-creator/pull/28":
+        "Show translation notes as plain text",
+    "https://github.com/swapnanil/vectr/pull/7":
+        "Skip empty prompts when no notes match",
+    "https://github.com/tenalisriharsha/chaos-kit/pull/39":
+        "Distinguish invalid Prometheus URLs from invalid JSON",
     "https://github.com/egfanboy/mediapire-common/pull/13":
         "Let individual routes opt out of CORS headers while preserving preflight handling.",
     "https://github.com/brokeyourbike/clearbank-api-client-go/pull/66":
@@ -70,18 +86,18 @@ def external_prs(pages):
         raise ValueError("Incomplete pull request history")
     if not prs:
         raise ValueError("Unexpected empty result, keeping the previous table")
-    # A newly merged or closed PR should resurface even if it was opened long ago.
+    # Keep the most recent merges first within their group, even for older PRs.
     return sorted(prs, key=lambda pr: (
         pr["mergedAt"] or pr["closedAt"] or pr["createdAt"], pr["url"]
     ), reverse=True)
 
 
 def status(pr):
-    if pr["mergedAt"] or pr["state"] == "MERGED":
-        return "🟣 Merged"
-    if pr["state"] == "CLOSED":
-        return "🔴 Closed"
-    return "⚪ Draft" if pr["isDraft"] else "🟢 Open"
+    if pr["mergedAt"]:
+        return "MERGED"
+    if pr["state"] == "OPEN" and pr["isDraft"]:
+        return "DRAFT"
+    return pr["state"]
 
 
 def plain_title(title):
@@ -99,7 +115,7 @@ def table(prs):
             raise ValueError("Unexpected GitHub PR URL")
         repo, number = match.groups()
         change = DESCRIPTIONS.get(url) or plain_title(pr["title"])
-        rows.append(f"| [{repo} #{number}]({url}) | {status(pr)} | {change} |")
+        rows.append(f"| [{repo} #{number}]({url}) | {LABELS[status(pr)]} | {change} |")
     return "\n".join(rows)
 
 
@@ -110,12 +126,19 @@ def update(readme, prs):
         or readme.index(END) < readme.index(START)
     ):
         raise ValueError("Missing or ambiguous README markers")
-    content = table(prs[:VISIBLE])
-    if len(prs) > VISIBLE:
-        content += (
-            f"\n\n<details>\n<summary>More pull requests ({len(prs) - VISIBLE})</summary>\n\n"
-            f"{table(prs[VISIBLE:])}\n\n</details>"
+    groups = {key: [] for key in LABELS}
+    for pr in prs:
+        groups[status(pr)].append(pr)
+    merged, opened = groups["MERGED"], groups["OPEN"]
+    visible = merged[:MERGED_LIMIT] + opened[:OPEN_LIMIT]
+    more = merged[MERGED_LIMIT:] + opened[OPEN_LIMIT:] + groups["DRAFT"] + groups["CLOSED"]
+    sections = [table(visible)] if visible else []
+    if more:
+        sections.append(
+            f"<details>\n<summary>More pull requests ({len(more)})</summary>\n\n"
+            f"{table(more)}\n\n</details>"
         )
+    content = "\n\n".join(sections)
     before = readme.split(START)[0]
     after = readme.split(END)[1]
     return f"{before}{START}\n\n{content}\n\n{END}{after}"
