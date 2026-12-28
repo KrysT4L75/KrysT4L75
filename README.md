@@ -1,4 +1,4 @@
-# Hi, I’m KrysT4L75 👋
+# Hi, I’m Fynn ZHAO 👋
 
 I work on machine learning for healthcare. Have a question or an idea you’d like to share? [Come say hi](https://kryst4l75.github.io/#contact) — I’m happy to chat about anything!
 
