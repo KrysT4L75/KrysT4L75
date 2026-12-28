@@ -4,13 +4,13 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 ## Research
 
-- **EHRs** · I’m studying how language models can turn electronic health records into features for clinical prediction.
+- **Electronic health records (EHRs)** · We use MIMIC and our own dataset to predict clinical outcomes. We’re exploring how AI agents can automate feature engineering by proposing, testing, and refining features based on validation results. We’re keeping the repo private for now due to data access restrictions, but [I’d love to discuss our approach](https://kryst4l75.github.io/#contact)!
 - **[NSSI](https://github.com/KrysT4L75/NSSI-Model)** · I used blood tests and multi-omics data to build models for identifying non-suicidal self-injury in adolescents.
 - **[Memo-Patho](https://github.com/RoarBoil/Memo-Patho)** · I helped benchmark this model for predicting whether variants in transmembrane proteins can cause disease.
 
 ## Two AI agents I’m building
 
-- **MindBridge** helps students talk through stress and find mental health resources on campus.
+- **[MindFlow](https://github.com/KrysT4L75/MindFlow)** helps students talk through stress and find mental health resources on campus.
 - **[Everwell](https://github.com/KrysT4L75/EverwellAgent)** runs locally and helps you track blood pressure and prepare questions for your next checkup.
 
 ## Open source contributions
