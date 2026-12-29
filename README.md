@@ -19,24 +19,25 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [cquarry #396](https://github.com/VirInvictus/cquarry/pull/396) | 🟣 Merged | Fix error handling for annotation search and counts on older Calibre libraries |
 | [bengaluru-traffic #60](https://github.com/mchittineni/bengaluru-traffic/pull/60) | 🟣 Merged | Calculate peak delay across individual traffic queues |
 | [steam-value-lookup #12](https://github.com/quangshuynh/steam-value-lookup/pull/12) | 🟣 Merged | Handle malformed Steam profiles without a server error |
 | [portwyrm #64](https://github.com/groupsum/portwyrm/pull/64) | 🟣 Merged | Test JSON input from files and the command line |
 | [stream2py #51](https://github.com/i2mint/stream2py/pull/51) | 🟣 Merged | Let readers finish when a stream ends |
-| [syFinance #75](https://github.com/AkaruiYami/syFinance/pull/75) | 🟣 Merged | Add editable priorities to wishlist items |
+| [bengaluru-traffic #61](https://github.com/mchittineni/bengaluru-traffic/pull/61) | 🟢 Open | fix&#40;analysis&#41;: use the Karnataka 2027 holiday calendar |
 | [meds #117](https://github.com/Medical-Event-Data-Standard/meds/pull/117) | 🟢 Open | Add an optional synthetic flag to dataset metadata |
 | [opg-incident-response #473](https://github.com/ministryofjustice/opg-incident-response/pull/473) | 🟢 Open | Preserve fenced code in pinned Slack messages on the incident timeline |
-| [biodome #70](https://github.com/cjrh/biodome/pull/70) | 🟢 Open | Encode environment values as UTF-8 for bytes defaults |
 
 <details>
-<summary>More pull requests (16)</summary>
+<summary>More pull requests (17)</summary>
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [syFinance #75](https://github.com/AkaruiYami/syFinance/pull/75) | 🟣 Merged | Add editable priorities to wishlist items |
+| [biodome #70](https://github.com/cjrh/biodome/pull/70) | 🟢 Open | Encode environment values as UTF-8 for bytes defaults |
 | [learn-bulgarian-flashcard-creator #28](https://github.com/arobirosa/learn-bulgarian-flashcard-creator/pull/28) | 🟢 Open | Show translation notes as plain text |
 | [vectr #7](https://github.com/swapnanil/vectr/pull/7) | 🟢 Open | Skip empty prompts when no notes match |
 | [chaos-kit #39](https://github.com/tenalisriharsha/chaos-kit/pull/39) | 🟢 Open | Distinguish invalid Prometheus URLs from invalid JSON |
-| [cquarry #396](https://github.com/VirInvictus/cquarry/pull/396) | 🟢 Open | Fix error handling for annotation search and counts on older Calibre libraries |
 | [python-data-validation-pipeline #9](https://github.com/arpadd23/python-data-validation-pipeline/pull/9) | 🟢 Open | Add JSON output to recpipe audit |
 | [ai-arsenal #45](https://github.com/mgiovani/ai-arsenal/pull/45) | 🟢 Open | fix&#40;review-code&#41;: accept file as an alias for path in findings |
 | [Harneloop #7](https://github.com/OpenRootdev/Harneloop/pull/7) | 🟢 Open | Fix session brief ordering after attempt 9999 |
