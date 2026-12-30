@@ -1,6 +1,6 @@
 import unittest
 
-from update_prs import END, LOGIN, MERGED_LIMIT, OPEN_LIMIT, START, external_prs, update
+from update_prs import END, LOGIN, START, external_prs, update
 
 
 def pr(number, owner="other", visibility="PUBLIC", **changes):
@@ -50,20 +50,27 @@ class ProfileTests(unittest.TestCase):
             self.assertEqual(result.count(label), 1)
         self.assertEqual(update(result, prs), result)
 
-    def test_highlights_keep_room_for_both_merged_and_open(self):
-        merged = [pr(i, state="MERGED") for i in range(MERGED_LIMIT + 1)]
-        opened = [pr(100 + i) for i in range(OPEN_LIMIT + 1)]
+    def test_all_prs_share_one_collapsed_table(self):
+        merged = [pr(i, state="MERGED") for i in range(6)]
+        opened = [pr(100 + i) for i in range(4)]
         prs = [pr(200, state="CLOSED"), pr(201, isDraft=True)] + opened + merged
         result = update(self.template, prs)
-        visible, more = result.split("<details>")
-        self.assertEqual(visible.count("Merged"), MERGED_LIMIT)
-        self.assertEqual(visible.count("Open"), OPEN_LIMIT)
-        self.assertLess(visible.rindex("Merged"), visible.index("Open"))
-        self.assertIn("More pull requests (4)", more)
-        for item in (merged[-1], opened[-1], prs[0], prs[1]):
-            self.assertIn(item["url"], more)
+        before, rest = result.split("<details>")
+        inside, after = rest.split("</details>")
+        self.assertNotIn("|", before + after)
+        self.assertNotIn("github.com", before + after)
+        self.assertIn("<summary>View all 12 pull requests</summary>\n\n|", inside)
+        self.assertEqual(inside.count("| Pull request |"), 1)
+        self.assertLess(inside.rindex("Merged"), inside.index("Open"))
+        self.assertIn("https://github.com/search?", inside)
         for item in prs:
-            self.assertEqual(result.count(f'({item["url"]})'), 1)
+            self.assertEqual(inside.count(f'({item["url"]})'), 1)
+
+    def test_one_pr_is_also_collapsed(self):
+        result = update(self.template, [pr(1)])
+        self.assertIn("<details>\n<summary>View 1 pull request</summary>", result)
+        self.assertLess(result.index("<details>"), result.index(pr(1)["url"]))
+        self.assertLess(result.index(pr(1)["url"]), result.index("</details>"))
 
     def test_only_drafts_and_closed_does_not_show_an_empty_table(self):
         result = update(self.template, [pr(1, isDraft=True), pr(2, state="CLOSED")])

@@ -17,6 +17,9 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 <!-- external-prs:start -->
 
+<details>
+<summary>View all 39 pull requests</summary>
+
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
 | [wfdb-python #1111](https://github.com/MIT-LCP/wfdb-python/pull/1111) | 🟣 Merged | Preserve frame timing from sequence numbers in split_segments |
@@ -24,21 +27,15 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [bengaluru-traffic #61](https://github.com/mchittineni/bengaluru-traffic/pull/61) | 🟣 Merged | fix&#40;analysis&#41;: use the Karnataka 2027 holiday calendar |
 | [Montlify #42](https://github.com/etisamhaq/Montlify/pull/42) | 🟣 Merged | Show numbered search sources below agent replies in both chat views |
 | [vectr #7](https://github.com/swapnanil/vectr/pull/7) | 🟣 Merged | Skip empty prompts when no notes match |
-| [agent-communication-mcp #12](https://github.com/mkXultra/agent-communication-mcp/pull/12) | 🟢 Open | fix&#40;cloud&#41;: preserve attachment deletion flags in message results |
-| [cutover-mcp-public #67](https://github.com/gocutover/cutover-mcp-public/pull/67) | 🟢 Open | Accept rejected runbook templates and distinguish invalid upstream responses |
-| [treelang #246](https://github.com/cs0lar/treelang/pull/246) | 🟢 Open | fix&#40;compiler&#41;: locate unsupported v1 operations before tool lookup |
-
-<details>
-<summary>More pull requests (31)</summary>
-
-| Pull request | Status | Change |
-| :--- | :--- | :--- |
 | [cquarry #396](https://github.com/VirInvictus/cquarry/pull/396) | 🟣 Merged | Fix error handling for annotation search and counts on older Calibre libraries |
 | [bengaluru-traffic #60](https://github.com/mchittineni/bengaluru-traffic/pull/60) | 🟣 Merged | Calculate peak delay across individual traffic queues |
 | [steam-value-lookup #12](https://github.com/quangshuynh/steam-value-lookup/pull/12) | 🟣 Merged | Handle malformed Steam profiles without a server error |
 | [portwyrm #64](https://github.com/groupsum/portwyrm/pull/64) | 🟣 Merged | Test JSON input from files and the command line |
 | [stream2py #51](https://github.com/i2mint/stream2py/pull/51) | 🟣 Merged | Let readers finish when a stream ends |
 | [syFinance #75](https://github.com/AkaruiYami/syFinance/pull/75) | 🟣 Merged | Add editable priorities to wishlist items |
+| [agent-communication-mcp #12](https://github.com/mkXultra/agent-communication-mcp/pull/12) | 🟢 Open | fix&#40;cloud&#41;: preserve attachment deletion flags in message results |
+| [cutover-mcp-public #67](https://github.com/gocutover/cutover-mcp-public/pull/67) | 🟢 Open | Accept rejected runbook templates and distinguish invalid upstream responses |
+| [treelang #246](https://github.com/cs0lar/treelang/pull/246) | 🟢 Open | fix&#40;compiler&#41;: locate unsupported v1 operations before tool lookup |
 | [moabb #1515](https://github.com/NeuroTechX/moabb/pull/1515) | 🟢 Open | Defer loading BIDS samples until raw processing needs them |
 | [meds #118](https://github.com/Medical-Event-Data-Standard/meds/pull/118) | 🟢 Open | Build or complete code metadata from streamed MEDS event batches |
 | [drews-xcode-mcp #12](https://github.com/drewster99/drews-xcode-mcp/pull/12) | 🟢 Open | Report local side effects of debug_list_notification_history to MCP clients |
@@ -65,8 +62,8 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [OfisalitaBot #94](https://github.com/Ofisalita/OfisalitaBot/pull/94) | 🔴 Closed | Handle empty /gpt and /ai prompts before creating a model client |
 | [rait #70](https://github.com/nyetwurk/rait/pull/70) | 🔴 Closed | Limit “Replace All in Tabs” to bookmark folders and leave tabs open for empty folders. |
 
+[Browse pull requests on GitHub →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKrysT4L75+-user%3AKrysT4L75&type=pullrequests)
+
 </details>
 
 <!-- external-prs:end -->
-
-[View all my external pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKrysT4L75+-user%3AKrysT4L75&type=pullrequests)

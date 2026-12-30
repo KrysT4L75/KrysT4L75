@@ -8,8 +8,10 @@ from pathlib import Path
 LOGIN = "KrysT4L75"
 START = "<!-- external-prs:start -->"
 END = "<!-- external-prs:end -->"
-MERGED_LIMIT = 5
-OPEN_LIMIT = 3
+SEARCH_URL = (
+    "https://github.com/search?q=is%3Apr+is%3Apublic+"
+    f"author%3A{LOGIN}+-user%3A{LOGIN}&type=pullrequests"
+)
 LABELS = {"MERGED": "🟣 Merged", "OPEN": "🟢 Open", "DRAFT": "⚪ Draft", "CLOSED": "🔴 Closed"}
 QUERY = """
 query($login: String!, $endCursor: String) {
@@ -129,16 +131,15 @@ def update(readme, prs):
     groups = {key: [] for key in LABELS}
     for pr in prs:
         groups[status(pr)].append(pr)
-    merged, opened = groups["MERGED"], groups["OPEN"]
-    visible = merged[:MERGED_LIMIT] + opened[:OPEN_LIMIT]
-    more = merged[MERGED_LIMIT:] + opened[OPEN_LIMIT:] + groups["DRAFT"] + groups["CLOSED"]
-    sections = [table(visible)] if visible else []
-    if more:
-        sections.append(
-            f"<details>\n<summary>More pull requests ({len(more)})</summary>\n\n"
-            f"{table(more)}\n\n</details>"
-        )
-    content = "\n\n".join(sections)
+    ordered = [pr for group in groups.values() for pr in group]
+    count = len(ordered)
+    summary = "View 1 pull request" if count == 1 else f"View all {count} pull requests"
+    content = (
+        f"<details>\n<summary>{summary}</summary>\n\n"
+        f"{table(ordered)}\n\n"
+        f"[Browse pull requests on GitHub →]({SEARCH_URL})\n\n"
+        "</details>"
+    )
     before = readme.split(START)[0]
     after = readme.split(END)[1]
     return f"{before}{START}\n\n{content}\n\n{END}{after}"
