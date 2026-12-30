@@ -8,12 +8,12 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 - **[NSSI](https://github.com/KrysT4L75/NSSI-Model)** · I used blood tests and multi-omics data to build models for identifying non-suicidal self-injury in adolescents.
 - **[Memo-Patho](https://github.com/RoarBoil/Memo-Patho)** · I helped benchmark this model for predicting whether variants in transmembrane proteins can cause disease.
 
-## Two AI agents I’m building
+## The agents app I’m building
 
 - **[MindFlow](https://github.com/KrysT4L75/MindFlow)** helps students talk through stress and find mental health resources on campus.
 - **[Everwell](https://github.com/KrysT4L75/EverwellAgent)** runs locally and helps you track blood pressure and prepare questions for your next checkup.
 
-## Open source contributions
+## Some open source contributions
 
 <!-- external-prs:start -->
 
