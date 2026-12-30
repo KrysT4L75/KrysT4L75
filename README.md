@@ -22,6 +22,7 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [treelang #246](https://github.com/cs0lar/treelang/pull/246) | 🟣 Merged | fix&#40;compiler&#41;: locate unsupported v1 operations before tool lookup |
 | [mdlint #74](https://github.com/mprpic/mdlint/pull/74) | 🟣 Merged | Add --no-exclude to check files excluded by the configuration |
 | [wfdb-python #1111](https://github.com/MIT-LCP/wfdb-python/pull/1111) | 🟣 Merged | Preserve frame timing from sequence numbers in split_segments |
 | [wfdb-python #1110](https://github.com/MIT-LCP/wfdb-python/pull/1110) | 🟣 Merged | Compare XQRS T-wave slopes on the same scale |
@@ -36,7 +37,6 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [syFinance #75](https://github.com/AkaruiYami/syFinance/pull/75) | 🟣 Merged | Add editable priorities to wishlist items |
 | [agent-communication-mcp #12](https://github.com/mkXultra/agent-communication-mcp/pull/12) | 🟢 Open | fix&#40;cloud&#41;: preserve attachment deletion flags in message results |
 | [cutover-mcp-public #67](https://github.com/gocutover/cutover-mcp-public/pull/67) | 🟢 Open | Accept rejected runbook templates and distinguish invalid upstream responses |
-| [treelang #246](https://github.com/cs0lar/treelang/pull/246) | 🟢 Open | fix&#40;compiler&#41;: locate unsupported v1 operations before tool lookup |
 | [moabb #1515](https://github.com/NeuroTechX/moabb/pull/1515) | 🟢 Open | Defer loading BIDS samples until raw processing needs them |
 | [meds #118](https://github.com/Medical-Event-Data-Standard/meds/pull/118) | 🟢 Open | Build or complete code metadata from streamed MEDS event batches |
 | [drews-xcode-mcp #12](https://github.com/drewster99/drews-xcode-mcp/pull/12) | 🟢 Open | Report local side effects of debug_list_notification_history to MCP clients |
