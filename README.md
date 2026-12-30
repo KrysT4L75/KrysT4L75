@@ -22,6 +22,7 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [mdlint #74](https://github.com/mprpic/mdlint/pull/74) | 🟣 Merged | Add --no-exclude to check files excluded by the configuration |
 | [wfdb-python #1111](https://github.com/MIT-LCP/wfdb-python/pull/1111) | 🟣 Merged | Preserve frame timing from sequence numbers in split_segments |
 | [wfdb-python #1110](https://github.com/MIT-LCP/wfdb-python/pull/1110) | 🟣 Merged | Compare XQRS T-wave slopes on the same scale |
 | [bengaluru-traffic #61](https://github.com/mchittineni/bengaluru-traffic/pull/61) | 🟣 Merged | fix&#40;analysis&#41;: use the Karnataka 2027 holiday calendar |
@@ -52,7 +53,6 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [python-data-validation-pipeline #9](https://github.com/arpadd23/python-data-validation-pipeline/pull/9) | 🟢 Open | Add JSON output to recpipe audit |
 | [ai-arsenal #45](https://github.com/mgiovani/ai-arsenal/pull/45) | 🟢 Open | fix&#40;review-code&#41;: accept file as an alias for path in findings |
 | [Harneloop #7](https://github.com/OpenRootdev/Harneloop/pull/7) | 🟢 Open | Fix session brief ordering after attempt 9999 |
-| [mdlint #74](https://github.com/mprpic/mdlint/pull/74) | 🟢 Open | Add --no-exclude to check files excluded by the configuration |
 | [layer-grep #86](https://github.com/AlexVishnivetsky/layer-grep/pull/86) | 🟢 Open | Exclude TypeScript type-only imports and re-exports from the dependency graph |
 | [budget-forecaster #422](https://github.com/corentin-core/budget-forecaster/pull/422) | 🟢 Open | fix: Keep demo payments linked when saving planned operations |
 | [mediapire-common #13](https://github.com/egfanboy/mediapire-common/pull/13) | 🟢 Open | Let individual routes opt out of CORS headers while preserving preflight handling. |
