@@ -22,6 +22,7 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [py-3rdparty-mediawiki #142](https://github.com/WolfgangFahl/py-3rdparty-mediawiki/pull/142) | 🟣 Merged | Fix MCP revision lookup by querying MediaWiki with revids alone |
 | [clearbank-api-client-go #66](https://github.com/brokeyourbike/clearbank-api-client-go/pull/66) | 🟣 Merged | Check an API token with `GET /v1/Test` without signing a request body. |
 | [moabb #1515](https://github.com/NeuroTechX/moabb/pull/1515) | 🟣 Merged | Defer loading BIDS samples until raw processing needs them |
 | [moabb #1514](https://github.com/NeuroTechX/moabb/pull/1514) | 🟣 Merged | Support per-subject Euclidean alignment in cross-subject pipelines |
@@ -42,7 +43,6 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [cutover-mcp-public #67](https://github.com/gocutover/cutover-mcp-public/pull/67) | 🟢 Open | Accept rejected runbook templates and distinguish invalid upstream responses |
 | [meds #118](https://github.com/Medical-Event-Data-Standard/meds/pull/118) | 🟢 Open | Build or complete code metadata from streamed MEDS event batches |
 | [drews-xcode-mcp #12](https://github.com/drewster99/drews-xcode-mcp/pull/12) | 🟢 Open | Report local side effects of debug_list_notification_history to MCP clients |
-| [py-3rdparty-mediawiki #142](https://github.com/WolfgangFahl/py-3rdparty-mediawiki/pull/142) | 🟢 Open | Fix MCP revision lookup by querying MediaWiki with revids alone |
 | [mpds-client #25](https://github.com/mpds-io/mpds-client/pull/25) | 🟢 Open | Return empty results for MPDS searches with no hits |
 | [pittgoogle-client #155](https://github.com/mwvgroup/pittgoogle-client/pull/155) | 🟢 Open | Support NumPy integer, float and boolean scalars in JSON alerts |
 | [rcos_io #260](https://github.com/rcos/rcos_io/pull/260) | 🟢 Open | Show both dates for meetings spanning multiple local days |
