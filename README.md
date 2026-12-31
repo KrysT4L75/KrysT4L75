@@ -22,6 +22,7 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 
 | Pull request | Status | Change |
 | :--- | :--- | :--- |
+| [biodome #70](https://github.com/cjrh/biodome/pull/70) | 🟣 Merged | Encode environment values as UTF-8 for bytes defaults |
 | [py-3rdparty-mediawiki #142](https://github.com/WolfgangFahl/py-3rdparty-mediawiki/pull/142) | 🟣 Merged | Fix MCP revision lookup by querying MediaWiki with revids alone |
 | [clearbank-api-client-go #66](https://github.com/brokeyourbike/clearbank-api-client-go/pull/66) | 🟣 Merged | Check an API token with `GET /v1/Test` without signing a request body. |
 | [moabb #1515](https://github.com/NeuroTechX/moabb/pull/1515) | 🟣 Merged | Defer loading BIDS samples until raw processing needs them |
@@ -47,7 +48,6 @@ I work on machine learning for healthcare. Have a question or an idea you’d li
 | [pittgoogle-client #155](https://github.com/mwvgroup/pittgoogle-client/pull/155) | 🟢 Open | Support NumPy integer, float and boolean scalars in JSON alerts |
 | [rcos_io #260](https://github.com/rcos/rcos_io/pull/260) | 🟢 Open | Show both dates for meetings spanning multiple local days |
 | [meds #117](https://github.com/Medical-Event-Data-Standard/meds/pull/117) | 🟢 Open | Add an optional synthetic flag to dataset metadata |
-| [biodome #70](https://github.com/cjrh/biodome/pull/70) | 🟢 Open | Encode environment values as UTF-8 for bytes defaults |
 | [learn-bulgarian-flashcard-creator #28](https://github.com/arobirosa/learn-bulgarian-flashcard-creator/pull/28) | 🟢 Open | Show translation notes as plain text |
 | [chaos-kit #39](https://github.com/tenalisriharsha/chaos-kit/pull/39) | 🟢 Open | Distinguish invalid Prometheus URLs from invalid JSON |
 | [python-data-validation-pipeline #9](https://github.com/arpadd23/python-data-validation-pipeline/pull/9) | 🟢 Open | Add JSON output to recpipe audit |
